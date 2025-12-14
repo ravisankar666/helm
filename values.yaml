@@ -1,6 +1,6 @@
 deployment: 
    replicas: 5
-   imageVersion: latest
+   imageVersion: stable-bookworm-perl
 service:
   type: LoadBalancer
   servicePort: 80   
